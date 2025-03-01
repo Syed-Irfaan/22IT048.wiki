@@ -54,3 +54,22 @@
 
 20.pull the getting-started image
 ![Screenshot 2025-03-01 120116](https://github.com/user-attachments/assets/5236d9ba-a843-4c0d-992a-b5c68ad22f20)
+
+21.run the getting-started image
+![Screenshot 2025-03-01 121205](https://github.com/user-attachments/assets/125d02d7-9659-4c3a-baf5-678ca3044906)
+
+22.run the image in background
+![Screenshot 2025-03-01 121546](https://github.com/user-attachments/assets/908dc048-9236-43a0-9980-6e36de06c5fc)
+
+23.status of container
+![Screenshot 2025-03-01 122133](https://github.com/user-attachments/assets/69dcef04-3e5d-4b73-ab93-dd9d090415af)
+
+24. running on port 80
+![Screenshot 2025-03-01 122819](https://github.com/user-attachments/assets/be41bdc9-77d8-4921-b82c-9d81d79e94c2)
+
+25.change the port
+![Screenshot 2025-03-01 123103](https://github.com/user-attachments/assets/afbacf61-108a-410a-89e2-f178685e266b)
+
+26.website output
+![Screenshot 2025-03-01 123639](https://github.com/user-attachments/assets/22304327-5313-4960-aa1f-b34ea124569d)
+
