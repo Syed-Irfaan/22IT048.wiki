@@ -11,7 +11,7 @@
 5.Initiated Git!
 ![Screenshot 2025-02-23 123656](https://github.com/user-attachments/assets/ea6c8d2f-9cf6-4ab2-b120-a64c5eb1583d)
 
-6. Creaetd text file 22IT048.txt
+6. Created text file 22IT048.txt
 
 7.Git Configuration!
 ![Screenshot 2025-02-23 125449](https://github.com/user-attachments/assets/4ee2be14-85f8-4686-b5e6-d52a4d31dc26)
