@@ -49,3 +49,6 @@
 18.docker container commands 
 ![Screenshot 2025-03-01 114429](https://github.com/user-attachments/assets/b0e9e3f6-a0bb-4f32-9df2-8954cb42fccc)
 
+19.delete the container
+![Screenshot 2025-03-01 114855](https://github.com/user-attachments/assets/85aab1c0-2727-4a82-a17d-afb2da60fe71)
+
