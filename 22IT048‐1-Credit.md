@@ -21,3 +21,6 @@
 
 9.Git log 
 ![Screenshot 2025-03-01 094829](https://github.com/user-attachments/assets/bc92e75b-711f-4536-9089-34e2852e02cc)
+
+10. cmd to push the 22IT048.txt file
+![Screenshot 2025-03-01 095156](https://github.com/user-attachments/assets/c60a4e95-5b14-4017-96dc-f6f104b71ef1)
