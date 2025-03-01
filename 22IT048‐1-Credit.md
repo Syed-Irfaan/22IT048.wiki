@@ -78,3 +78,15 @@
 
 28.docker logout
 ![Screenshot 2025-03-01 140819](https://github.com/user-attachments/assets/be62d07f-c2fc-408b-936b-cb236acaacbd)
+
+29.creating python file 
+![Screenshot 2025-03-01 145711](https://github.com/user-attachments/assets/68a6aa77-bb3f-4015-918d-309ec735fdb5)
+
+30.running python file 
+![Screenshot 2025-03-01 145221](https://github.com/user-attachments/assets/54c8c478-601b-4f7a-9d79-7c9b0a5076a2)
+
+31.displaying output
+![Screenshot 2025-03-01 151352](https://github.com/user-attachments/assets/4f48a776-9760-4bce-ab3d-fd59214c32dc)
+
+32.getting details
+![Screenshot 2025-03-01 151450](https://github.com/user-attachments/assets/d90118b4-f8ac-4e48-83da-7af7d19e7531)
