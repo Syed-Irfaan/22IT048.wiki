@@ -46,3 +46,6 @@
 17.run the image 
 ![Screenshot 2025-03-01 113855](https://github.com/user-attachments/assets/a63cd836-336e-4886-9677-b996ed3c3763)
 
+18.docker container commands 
+![Screenshot 2025-03-01 114429](https://github.com/user-attachments/assets/b0e9e3f6-a0bb-4f32-9df2-8954cb42fccc)
+
