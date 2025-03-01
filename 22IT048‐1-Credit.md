@@ -24,3 +24,15 @@
 
 10. cmd to push the 22IT048.txt file
 ![Screenshot 2025-03-01 095156](https://github.com/user-attachments/assets/c60a4e95-5b14-4017-96dc-f6f104b71ef1)
+
+11.Displaying the file!
+![Screenshot 2025-03-01 111351](https://github.com/user-attachments/assets/2a5bc9ab-1226-4535-8df8-b5d4394a61f6)
+
+12.Docker version!
+![Screenshot 2025-03-01 103443](https://github.com/user-attachments/assets/2b59ea4d-cb00-4567-88d3-88333d168cc4)
+
+13.pull image
+![Screenshot 2025-03-01 105019](https://github.com/user-attachments/assets/8e0bf895-2867-4f45-b824-b088db645567)
+
+14.docker pull hello-world
+![Screenshot 2025-03-01 111851](https://github.com/user-attachments/assets/7cde2d3a-9bf1-41cf-8078-e15e854e7124)
