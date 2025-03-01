@@ -36,3 +36,13 @@
 
 14.docker pull hello-world
 ![Screenshot 2025-03-01 111851](https://github.com/user-attachments/assets/7cde2d3a-9bf1-41cf-8078-e15e854e7124)
+
+15.view images
+![Screenshot 2025-03-01 112430](https://github.com/user-attachments/assets/a26cf416-1e31-4ad9-93bd-0770b4eff461)
+
+16.remove images 
+![Screenshot 2025-03-01 112506](https://github.com/user-attachments/assets/747e75eb-6c01-404c-b0c5-f464017c7ed0)
+
+17.run the image 
+![Screenshot 2025-03-01 113855](https://github.com/user-attachments/assets/a63cd836-336e-4886-9677-b996ed3c3763)
+
