@@ -52,3 +52,5 @@
 19.delete the container
 ![Screenshot 2025-03-01 114855](https://github.com/user-attachments/assets/85aab1c0-2727-4a82-a17d-afb2da60fe71)
 
+20.pull the getting-started image
+![Screenshot 2025-03-01 120116](https://github.com/user-attachments/assets/5236d9ba-a843-4c0d-992a-b5c68ad22f20)
