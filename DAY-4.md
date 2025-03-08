@@ -3,3 +3,6 @@ created ml.py file
 
 created a hello-world.yml
 ![image](https://github.com/user-attachments/assets/b26f14e1-7c4e-4ee0-9654-864627b2764f)
+
+pushed the yml file 
+![image](https://github.com/user-attachments/assets/df4d6092-e439-471c-b3ae-df702fe4ccd4)
